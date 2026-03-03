@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Future Tech Company</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+    background: linear-gradient(to right, #0f172a, #1e3a8a);
+    color: #fff;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #020617;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(to right, #2563eb, #38bdf8);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    animation: fadeIn 2s ease-in;
+}
+
+/* HERO IMAGE */
+.hero img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* SECTION */
+section {
+    padding: 40px 20px;
+    animation: fadeUp 1s ease-in;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+/* SERVICES */
+.services-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.services-list {
+    flex: 1;
+}
+
+.services-list ul {
+    padding-left: 20px;
+}
+
+.services-list li {
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #1e293b;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT FOR SERVICES */
+.services-list li:hover {
+    background: #38bdf8;
+    color: #000;
+    transform: scale(1.05);
+}
+
+/* PROFILE IMAGE */
+.profile {
+    flex: 1;
+    text-align: center;
+}
+
+.profile img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    transition: 0.4s;
+}
+
+/* IMAGE HOVER */
+.profile img:hover {
+    transform: rotate(5deg) scale(1.1);
+    box-shadow: 0 0 25px #38bdf8;
+}
+
+/* CONTACT */
+.contact {
+    background: #020617;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: black;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.btn:hover {
+    background: #2563eb;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .services-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile img {
+        width: 200px;
+        height: 200px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Nathan Emelieze co & Tech</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HEADER -->
+<header>
+    <h1>Nathan Tech Solutions 🚀</h1>
+    <p>Building The Future with Technology</p>
+</header>
+
+<!-- HERO IMAGE -->
+<div class="hero">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Tech">
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About the Company</h2>
+    <p>
+        Nathan  Tech Solutions is a forward-thinking technology company focused on building
+        innovative web applications, software solutions, and digital platforms. 
+        As the CEO, I aim to create technology that changes lives.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Services Offered</h2>
+
+    <div class="services-container">
+
+        <div class="services-list">
+            <ul>
+                <li>💻 Web Development (Django & React)</li>
+                <li>📱 Mobile App Development</li>
+                <li>🎨 UI/UX Design</li>
+                <li>☁️ Cloud Deployment</li>
+                <li>🧠 IT Consulting</li>
+            </ul>
+        </div>
+
+        <div class="profile">
+            <!-- PUT YOUR IMAGE HERE -->
+            <img src="image.png" alt="CEO Image">
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@Nathamtech.com</p>
+    <p>Phone: +234 123 456 7890</p>
+    <p>Location: Lagos, Nigeria</p>
+
+    <a href="#" class="btn">Hire Us 🚀</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Nathan Tech Solutions</p>
+</footer>
+
+</body>
+</html>
